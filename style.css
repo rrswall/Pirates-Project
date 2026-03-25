@@ -1,6 +1,14 @@
+body {
+    width: 1440px;
+    margin: 0 auto;
+  }
+  
+ 
+ 
 .header {
     width: 667px;
     height: 93px;
+    margin-top: 60px;
     margin-left: 121px;
     font-weight: 700;
     font-size: 55px;
@@ -75,3 +83,128 @@ p {
 
 
 @import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+CU+Guides&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+
+@media (max-width: 835px) {
+    body {
+        width: 100%;
+      }
+
+      .header {
+        width: 586px;
+        height: 53px;
+        margin-left: 70px;
+        margin-top: 20px;
+        font-size: 32px;
+     }
+    
+     .content {
+        width: 383px;
+        height: 216px;
+        margin-left: 80px;
+        font-size: 14px;
+    }
+
+    .header1 {
+        width: 524px;
+        height: 53px;
+        margin-left: 70px;
+        margin-bottom: 80px;
+        font-size: 32px;
+    }
+
+    .cards {
+        margin-left: 48px;
+    }
+
+    .card {
+        width: 231px;
+        height: 190px;
+        border-radius: 17px;
+        overflow: hidden;
+        box-shadow:  1px 1px 1px 1px rgba(151, 151, 151, 0.8);
+    }
+
+    .card img {
+        height: 92px;
+    }
+
+    h3 {
+        font-size: 17px;
+    }
+    
+    
+    p {
+        font-size: 14px;
+    }
+    
+    .section2 {
+        margin-top: 80px;
+    }
+
+      
+  }
+  
+  @media (max-width: 375px) {
+    body {
+      width: 100%;
+
+    }
+
+    .header {
+        width: 310px;
+        height: 43px;
+        margin-left: 36px;
+        margin-top: 20px;
+        font-size: 26px;
+     }
+    
+     .content {
+        width: 299px;
+        height: 174px;
+        margin-left: 44px;
+        font-size: 12px;
+    }
+
+    .header1 {
+        width: 421px;
+        height: 43px;
+        margin-left: 34px;
+        margin-bottom: 40px;
+        font-size: 26px;
+    }
+
+    .cards {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin-left: 100px;
+    }
+
+    .card {
+        width: 185px;
+        height: 152px;
+        border-radius: 14px;
+        overflow: hidden;
+        box-shadow:  1px 1px 1px 1px rgba(151, 151, 151, 0.8);
+    }
+
+    .card img {
+        height: 74px;
+    }
+
+    h3 {
+        font-size: 14px;
+    }
+    
+    
+    p {
+        font-size: 12px;
+    }
+    
+    .section2 {
+        margin-top: 80px;
+    }
+
+  }
